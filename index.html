@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f4efe7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121110" media="(prefers-color-scheme: dark)">
 <title>Wunschliste Weihnachten 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,21 +18,25 @@
    TYPE Archivo schmal und kräftig für Titel, Inter für Text
    LAYOUT kurzer Gruß oben, darunter die Bühne mit beiden Geschenken nebeneinander, Details klappen unter dem Geschenk auf; Handy: untereinander */
 :root{color-scheme:light dark;
---bg:light-dark(#f4efe7,#16120e);
---ink:light-dark(#1d1a17,#efe8dd);
---soft:light-dark(#5f574d,#b8ad9e);
---kraft:light-dark(#c9a679,#6b5640);
---kraft2:light-dark(#b08c5e,#544332);
---kraft3:light-dark(#dcc199,#7d664c);
---paper:light-dark(#efe9e0,#d9d1c4);
---paper2:light-dark(#d9cfc1,#b9ae9e);
---paper3:light-dark(#faf7f2,#ebe5dc);
---card:light-dark(#ffffff,#211b16);
---line:light-dark(#e3d9cb,#3a3129);
---sky:light-dark(#e9dfcf,#211a14);
---red:light-dark(#a51d1d,#e0574c);
---band:light-dark(#9e1c1c,#b5352c);
---dev:light-dark(#2f3236,#2a2c30)}
+--bg:light-dark(#f4efe7,#121110);
+--ink:light-dark(#1d1a17,#f1ece4);
+--soft:light-dark(#5f574d,#a39b90);
+--kraft:light-dark(#c9a679,#9a7650);
+--kraft2:light-dark(#b08c5e,#7a5c3d);
+--kraft3:light-dark(#dcc199,#b08b60);
+--paper:light-dark(#efe9e0,#8f877c);
+--paper2:light-dark(#d9cfc1,#726b62);
+--paper3:light-dark(#faf7f2,#a59d91);
+--card:light-dark(#ffffff,#1d1b19);
+--line:light-dark(#e3d9cb,#2e2b28);
+--sky:light-dark(#e9dfcf,#191715);
+--red:light-dark(#a51d1d,#ef6b5f);
+--band:light-dark(#9e1c1c,#c2392f);
+--dev:light-dark(#2f3236,#4a4e55);
+--dev2:light-dark(#45494f,#62676f);
+--ray:light-dark(#ffffff,#ffd98a);
+--rayo:light-dark(.9,.55);
+--tag:light-dark(#fbf8f3,#e8e1d6)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -73,8 +79,8 @@ h1{font-family:Archivo,Inter,sans-serif;font-stretch:80%;font-weight:800;font-si
 @keyframes ribout{0%{opacity:1}100%{opacity:0}}
 .gift.open .lid{opacity:0;transform:translate(-150px,-40px) rotate(-70deg);animation:lidoff .85s cubic-bezier(.3,0,.5,1) .55s both}
 @keyframes lidoff{0%{transform:none;opacity:1}30%{transform:translate(-6px,-100px) rotate(-10deg);opacity:1}60%{opacity:1}100%{transform:translate(-150px,-40px) rotate(-70deg);opacity:0}}
-.gift.open .rays{opacity:.9;animation:raysin 1.1s ease-out .85s both}
-@keyframes raysin{0%{opacity:0;transform:scale(.2)}60%{opacity:1}100%{opacity:.9;transform:scale(1)}}
+.gift.open .rays{opacity:var(--rayo);animation:raysin 1.1s ease-out .85s both}
+@keyframes raysin{0%{opacity:0;transform:scale(.2)}60%{opacity:1}100%{opacity:var(--rayo);transform:scale(1)}}
 .gift.open .spin{animation:spin 26s linear 1s infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .gift.open .item{opacity:1;transform:none;animation:rise 1s cubic-bezier(.34,1.5,.6,1) .8s both}
@@ -93,9 +99,7 @@ h1{font-family:Archivo,Inter,sans-serif;font-stretch:80%;font-weight:800;font-si
 .prio{align-self:flex-start;font-size:14px;font-weight:600;color:var(--red);background:color-mix(in srgb,var(--red) 10%,transparent);border-radius:999px;padding:5px 12px}
 h2{font-family:Archivo,Inter,sans-serif;font-stretch:85%;font-weight:700;font-size:28px;line-height:1.1;letter-spacing:-.01em;margin:0}
 .card p{margin:0}
-dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:7px 16px;border-top:1px solid var(--line);padding-top:12px}
-dt{color:var(--soft);font-size:14px;padding-top:1px}
-dd{margin:0;font-size:15px}
+.meta{color:var(--soft);font-size:15px}
 .nw{white-space:nowrap}
 .acts{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:999px;font:600 15px/1 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;border:1.5px solid var(--ink);color:var(--ink);background:transparent}
@@ -113,14 +117,13 @@ dd{margin:0;font-size:15px}
 @media(prefers-reduced-motion:reduce){.lid,.card,.panel{transition:none}.gift:not(.open) .wob,.gift.open .wob,.gift.open .spin,.gift.open .flo,.gift.open .conf rect{animation:none}.gift.open .conf{opacity:0}.gift.open .lid{transform:none}.gift.open .lid,.gift.open .bow,.gift.open .rib{animation:fadeout .5s ease both}.gift.open .item{animation:fadein .7s ease .35s both}.gift.open .rays{animation:fadeup 1s ease .5s both}.panel{transition:grid-template-rows .4s ease .6s}.card{transition:opacity .4s ease .8s}}
 @keyframes fadeout{from{opacity:1}to{opacity:0}}
 @keyframes fadein{from{opacity:0;transform:none}to{opacity:1;transform:none}}
-@keyframes fadeup{from{opacity:0}to{opacity:.9}}
+@keyframes fadeup{from{opacity:0}to{opacity:var(--rayo)}}
 </style>
 </head>
 <body>
 <header class="wrap">
   <div>
     <h1>Hej Mama und Papa, hier sind meine Wünsche</h1>
-    <p class="lead">Falls ihr noch eine Idee sucht: Tippt einfach auf ein Geschenk und packt es aus.</p>
   </div>
   <p class="count" id="count">Noch <b>18 Tage</b> bis Heiligabend</p>
 </header>
@@ -132,7 +135,7 @@ dd{margin:0;font-size:15px}
 
 <footer class="end wrap">
   <div>
-    <p>Zusammen wären das ungefähr <span class="nw">105–125 €</span>. Ist natürlich nur eine Idee, ich freu mich über alles.</p>
+    <p>Ist nur eine Idee, ich freu mich über alles.</p>
     <p class="sig">Danke euch! Paul</p>
   </div>
   <div class="side">
@@ -146,12 +149,11 @@ dd{margin:0;font-size:15px}
   const wishes = [
     {
       prio: 'Wunsch Nr. 1',
-      sub: 'Darüber würde ich mich am meisten freuen',
+      sub: 'Mein größter Wunsch',
       name: 'Logitech MX Master 3S',
       kind: 'Kabellose Maus',
-      text: 'Eine richtig gute Maus für den Mac. Ich sitz jeden Tag dran, für Schule, Podcast und Programmieren, und so eine würde ich mir selbst nie gönnen.',
-      rows: [['Farbe', 'Graphit (dunkelgrau) fänd ich am schönsten'], ['Preis', 'ungefähr <span class="nw">75–90 €</span>'], ['Tipp', 'Am einfachsten direkt über den idealo-Link unten, da ist genau die richtige.']],
-      copy: 'Logitech MX Master 3S Graphit',
+      text: 'Eine richtig gute Maus für den Mac, die ich mir selbst nie gönnen würde.',
+      meta: 'Graphit · ca. <span class="nw">70 €</span><br>Bei idealo am günstigsten',
       links: [['Auf idealo ansehen', 'https://www.idealo.de/preisvergleich/OffersOfProduct/201968115_-mx-master-3s-graphit-logitech.html'], ['Bei Logitech', 'https://www.logitech.com/de-de/products/mice/mx-master-3s.910-006561.html']],
       wrap: 'kraft', art: 'mouse'
     },
@@ -160,9 +162,8 @@ dd{margin:0;font-size:15px}
       sub: 'Klein, aber würde viel bringen',
       name: 'ARCTIC X1-3D',
       kind: 'Monitorarm',
-      text: 'Damit der Bildschirm schwebt und mehr Platz auf dem Schreibtisch ist. Passt zu meinem Monitor und zum Tisch, hab ich schon nachgemessen.',
-      rows: [['Farbe', 'Schwarz, als einzelner Arm'], ['Preis', 'ungefähr <span class="nw">30–35 €</span> mit Versand'], ['Tipp', 'Auch hier am einfachsten über den idealo-Link. Um die 30 € ist ein guter Preis.']],
-      copy: 'ARCTIC X1-3D Monitorarm',
+      text: 'Damit der Bildschirm schwebt und mehr Platz auf dem Tisch ist. Passt, hab nachgemessen.',
+      meta: 'Schwarz · ca. <span class="nw">30–35 €</span><br>Bei idealo am günstigsten',
       links: [['Auf idealo ansehen', 'https://www.idealo.de/preisvergleich/OffersOfProduct/201574161_-x1-3d-monitorarm-mit-gasfeder-arctic-cooling.html'], ['Bei ARCTIC', 'https://www.arctic.de/us/X1-3D/X1-3D']],
       wrap: 'paper', art: 'arm'
     }
@@ -172,8 +173,8 @@ dd{margin:0;font-size:15px}
 
   const art = {
     mouse: `<ellipse cx="160" cy="214" rx="54" ry="8" fill="#000" opacity=".14"/>
-      <path d="M160 62 C204 62 218 108 216 150 C214 192 194 212 160 212 C126 212 106 192 104 150 C102 108 116 62 160 62Z" fill="var(--dev)"/>
-      <path d="M104 150 C100 126 106 104 116 94 C112 120 112 150 118 176 C110 170 105 162 104 150Z" fill="#45494f"/>
+      <path d="M160 62 C204 62 218 108 216 150 C214 192 194 212 160 212 C126 212 106 192 104 150 C102 108 116 62 160 62Z" fill="var(--dev)" stroke="var(--dev2)" stroke-width="1.5"/>
+      <path d="M104 150 C100 126 106 104 116 94 C112 120 112 150 118 176 C110 170 105 162 104 150Z" fill="var(--dev2)"/>
       <path d="M160 64 L160 124" stroke="#1a1c1f" stroke-width="2.5"/>
       <rect x="154" y="80" width="12" height="28" rx="6" fill="#8b9096"/>
       <path d="M180 74 C198 84 206 104 208 124" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".25"/>
@@ -182,7 +183,7 @@ dd{margin:0;font-size:15px}
       <rect x="116" y="120" width="16" height="80" rx="5" fill="var(--dev)"/>
       <path d="M124 128 L198 102" stroke="var(--dev)" stroke-width="14" stroke-linecap="round"/>
       <path d="M198 102 L232 70" stroke="var(--dev)" stroke-width="12" stroke-linecap="round"/>
-      <circle cx="198" cy="102" r="9" fill="#45494f"/>
+      <circle cx="198" cy="102" r="9" fill="var(--dev2)"/>
       <rect x="186" y="18" width="116" height="74" rx="5" fill="var(--dev)"/>
       <rect x="192" y="24" width="104" height="62" rx="2" fill="#5d6f82"/>
       <path d="M192 70 L232 44 L262 62 L296 40 L296 86 L192 86Z" fill="#7d93a8"/>
@@ -207,7 +208,7 @@ dd{margin:0;font-size:15px}
     const kraft = w.wrap === 'kraft';
     const f = kraft ? 'var(--kraft)' : 'var(--paper)', fs = kraft ? 'var(--kraft2)' : 'var(--paper2)', ft = kraft ? 'var(--kraft3)' : 'var(--paper3)';
     return `<svg viewBox="0 0 320 300" aria-hidden="true">
-      <defs><clipPath id="cl${i}"><rect x="-40" y="-80" width="400" height="300"/></clipPath><radialGradient id="rg${i}" gradientUnits="userSpaceOnUse" cx="160" cy="150" r="185"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><clipPath id="cr${i}"><rect x="-60" y="-90" width="440" height="258"/></clipPath></defs>
+      <defs><clipPath id="cl${i}"><rect x="-40" y="-80" width="400" height="300"/></clipPath><radialGradient id="rg${i}" gradientUnits="userSpaceOnUse" cx="160" cy="150" r="185"><stop offset="0" style="stop-color:var(--ray)" stop-opacity=".95"/><stop offset=".5" style="stop-color:var(--ray)" stop-opacity=".45"/><stop offset="1" style="stop-color:var(--ray)" stop-opacity="0"/></radialGradient><clipPath id="cr${i}"><rect x="-60" y="-90" width="440" height="258"/></clipPath></defs>
       <ellipse cx="164" cy="288" rx="130" ry="9" fill="#000" opacity=".1"/>
       <g class="wob">
         <g clip-path="url(#cr${i})"><g class="rays"><g class="spin" fill="url(#rg${i})">${rays}</g></g></g>
@@ -225,7 +226,7 @@ dd{margin:0;font-size:15px}
           <rect x="150" y="140" width="20" height="34" fill="var(--band)"/>
           <line x1="196" y1="146" x2="222" y2="196" stroke="var(--ink)" stroke-width="1.5" opacity=".7"/>
           <g transform="translate(208 194) rotate(8)">
-            <path d="M0 0 h44 l12 12 v34 h-56z" fill="#fbf8f3" stroke="var(--paper2)"/>
+            <path d="M0 0 h44 l12 12 v34 h-56z" fill="var(--tag)" stroke="var(--paper2)"/>
             <circle cx="48" cy="12" r="3.5" fill="var(--kraft2)"/>
             <text x="24" y="38" text-anchor="middle" font-family="Archivo, Inter, sans-serif" font-weight="800" font-size="26" fill="#1d1a17">${i + 1}</text>
           </g>
@@ -259,11 +260,10 @@ dd{margin:0;font-size:15px}
             <span class="prio">${esc(w.sub)}</span>
             <h2>${esc(w.name)}</h2>
             <p>${esc(w.text)}</p>
-            <dl>${w.rows.map(r => `<dt>${esc(r[0])}</dt><dd>${r[1]}</dd>`).join('')}</dl>
+            <p class="meta">${w.meta}</p>
             <div class="acts">
               <a class="btn main" href="${esc(w.links[0][1])}" target="_blank" rel="noopener">${esc(w.links[0][0])}</a>
               <a class="btn" href="${esc(w.links[1][1])}" target="_blank" rel="noopener">${esc(w.links[1][0])}</a>
-              <button class="btn" type="button" data-copy="${esc(w.copy)}">Name kopieren</button>
             </div>
           </article>
         </div>
@@ -280,14 +280,7 @@ dd{margin:0;font-size:15px}
     reset.hidden = !document.querySelector('.gift.open');
   };
 
-  document.body.addEventListener('click', async e => {
-    const c = e.target.closest('button[data-copy]');
-    if (c) {
-      try { await navigator.clipboard.writeText(c.dataset.copy); c.textContent = 'Kopiert'; }
-      catch (err) { c.textContent = c.dataset.copy; }
-      setTimeout(() => { c.textContent = 'Name kopieren'; }, 2200);
-      return;
-    }
+  document.body.addEventListener('click', e => {
     const g = e.target.closest('.gift');
     if (!g) return;
     const i = +g.id.split('-')[1];
